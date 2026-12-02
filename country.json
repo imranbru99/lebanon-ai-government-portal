@@ -1,0 +1,566 @@
+{
+  "name": "Lebanon",
+  "slug": "lebanon",
+  "iso2": "LB",
+  "accent": "#EE161F",
+  "capital": "Beirut",
+  "officialName": "Lebanese Republic",
+  "tagline": "Beirut desks for the Ministry of Public Health and the Civil Registry",
+  "population": "≈5.3 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Arabic",
+    "French"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Public Health coverage steps written for the Ministry of Public Health",
+    "Civil-registry extracts pointed at Interior and Municipalities",
+    "Governorate and qada routing for Beirut, Tripoli, Sidon, and Zahle"
+  ],
+  "priorityServices": [
+    "public-health",
+    "education-higher",
+    "interior-municipalities",
+    "finance",
+    "social-affairs",
+    "energy-water"
+  ],
+  "nationalFocus": "Pointing civil-registry extracts, public-hospital coverage, and school files at the Beirut ministry that still holds them.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "District",
+      "Municipality"
+    ],
+    "regions": [
+      {
+        "name": "Beirut",
+        "districts": [
+          {
+            "name": "Beirut",
+            "areas": [
+              "Achrafieh",
+              "Hamra",
+              "Mazraa"
+            ]
+          },
+          {
+            "name": "Medawar",
+            "areas": [
+              "Gemmayzeh",
+              "Mar Mikhael",
+              "Karantina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mount Lebanon",
+        "districts": [
+          {
+            "name": "Baabda",
+            "areas": [
+              "Baabda",
+              "Hadath",
+              "Furn el Chebbak"
+            ]
+          },
+          {
+            "name": "Metn",
+            "areas": [
+              "Jdeideh",
+              "Antelias",
+              "Bikfaya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North Lebanon",
+        "districts": [
+          {
+            "name": "Tripoli",
+            "areas": [
+              "Tell",
+              "Mina",
+              "Qobbeh"
+            ]
+          },
+          {
+            "name": "Zgharta",
+            "areas": [
+              "Zgharta",
+              "Ehden",
+              "Arde"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Lebanon",
+        "districts": [
+          {
+            "name": "Sidon",
+            "areas": [
+              "Sidon Old City",
+              "Dekerman",
+              "Hilaliye"
+            ]
+          },
+          {
+            "name": "Tyre",
+            "areas": [
+              "Tyre",
+              "Abbasiyeh",
+              "Qana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Beqaa",
+        "districts": [
+          {
+            "name": "Zahle",
+            "areas": [
+              "Zahle",
+              "Chtaura",
+              "Taalabaya"
+            ]
+          },
+          {
+            "name": "Baalbek",
+            "areas": [
+              "Baalbek",
+              "Douris",
+              "Nabi Chit"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nabatieh",
+        "districts": [
+          {
+            "name": "Nabatieh",
+            "areas": [
+              "Nabatieh",
+              "Kfar Roummane",
+              "Jbaa"
+            ]
+          },
+          {
+            "name": "Bint Jbeil",
+            "areas": [
+              "Bint Jbeil",
+              "Ainata",
+              "Maroun al-Ras"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is elected by Parliament. The president appoints the prime minister after binding parliamentary consultations, and the cabinet must win confidence.",
+  "executive": "President Joseph Aoun is head of state. Prime Minister Nawaf Salam leads the government. Verified 2 December 2026. Services still run through the standing ministries even where a file is slowed by the financial crisis.",
+  "repoDescription": "Lebanon citizen desk for Prime Minister Nawaf Salam's government, the Ministry of Public Health, and the civil registry at Interior and Municipalities.",
+  "sources": [
+    "http://www.pcm.gov.lb/",
+    "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Lebanon"
+  ],
+  "ministries": [
+    {
+      "slug": "public-health",
+      "name": "Ministry of Public Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Public Health contracts hospitals, runs primary health-care centers, and manages the chronic-medicine program.",
+      "services": [
+        {
+          "name": "Primary health center file",
+          "description": "A patient opens a file at a ministry primary health-care center Residents of Lebanon file this with Ministry of Public Health."
+        },
+        {
+          "name": "Hospital coverage request",
+          "description": "A patient asks whether a procedure is covered at a contracted hospital Residents of Lebanon file this with Ministry of Public Health."
+        },
+        {
+          "name": "Chronic medicine card",
+          "description": "A patient enrolls in the chronic-medicine program Residents of Lebanon file this with Ministry of Public Health."
+        }
+      ],
+      "commonIssues": [
+        "In Lebanon, which counter accepts Primary health center file when the applicant lives outside the main city",
+        "A Hospital coverage request file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Chronic medicine card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Primary health center file packet, matching the civil identity record.",
+        "Scan Hospital coverage request supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Primary health center file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a ministry primary health-care center Residents of Lebanon file this with Ministry of Public Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Primary health center file form must match the identity document Lebanon already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Primary health center file at Ministry of Public Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-higher",
+      "name": "Ministry of Education and Higher Education",
+      "icon": "GraduationCap",
+      "description": "Education and Higher Education runs public schools, the official examinations, and recognition of higher-education degrees.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Lebanon file this with Ministry of Education and Higher Education."
+        },
+        {
+          "name": "Official examination certificate",
+          "description": "A candidate requests the brevet or the baccalaureate certificate Residents of Lebanon file this with Ministry of Education and Higher Education."
+        },
+        {
+          "name": "Degree equivalence",
+          "description": "A graduate asks for equivalence of a higher-education degree Residents of Lebanon file this with Ministry of Education and Higher Education."
+        }
+      ],
+      "commonIssues": [
+        "In Lebanon, which counter accepts Public school place when the applicant lives outside the main city",
+        "A Official examination certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Degree equivalence after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan Official examination certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Lebanon file this with Ministry of Education and Higher Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Lebanon already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of Education and Higher Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "interior-municipalities",
+      "name": "Ministry of Interior and Municipalities",
+      "icon": "Shield",
+      "description": "Interior and Municipalities keeps the civil registry and supervises municipalities and the Internal Security Forces.",
+      "services": [
+        {
+          "name": "Civil registry extract",
+          "description": "A person requests an individual or family civil-registry extract Residents of Lebanon file this with Ministry of Interior and Municipalities."
+        },
+        {
+          "name": "Identity card",
+          "description": "Citizens apply for the identity card at the civil status office Residents of Lebanon file this with Ministry of Interior and Municipalities."
+        },
+        {
+          "name": "Municipal clearance",
+          "description": "A resident asks the municipality for a clearance the registry requires Residents of Lebanon file this with Ministry of Interior and Municipalities."
+        }
+      ],
+      "commonIssues": [
+        "In Lebanon, which counter accepts Civil registry extract when the applicant lives outside the main city",
+        "A Identity card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Municipal clearance after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Civil registry extract packet, matching the civil identity record.",
+        "Scan Identity card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Civil registry extract",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person requests an individual or family civil-registry extract Residents of Lebanon file this with Ministry of Interior and Municipalities."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Civil registry extract form must match the identity document Lebanon already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Civil registry extract at Ministry of Interior and Municipalities and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance issues the tax identification and collects taxes that are still being filed, including built-property tax.",
+      "services": [
+        {
+          "name": "Tax identification number",
+          "description": "A taxpayer obtains the finance ministry tax number Residents of Lebanon file this with Ministry of Finance."
+        },
+        {
+          "name": "Built property tax filing",
+          "description": "An owner files the built-property tax where the office is accepting returns Residents of Lebanon file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "A contractor asks for a tax-clearance statement Residents of Lebanon file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Lebanon, which counter accepts Tax identification number when the applicant lives outside the main city",
+        "A Built property tax filing file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax clearance after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax identification number packet, matching the civil identity record.",
+        "Scan Built property tax filing supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax identification number",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A taxpayer obtains the finance ministry tax number Residents of Lebanon file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax identification number form must match the identity document Lebanon already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax identification number at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-affairs",
+      "name": "Ministry of Social Affairs",
+      "icon": "HandHeart",
+      "description": "Social Affairs sponsors the National Poverty Targeting Program and licenses social institutions.",
+      "services": [
+        {
+          "name": "NPTP registration",
+          "description": "A household asks how to be considered for the National Poverty Targeting Program Residents of Lebanon file this with Ministry of Social Affairs."
+        },
+        {
+          "name": "Social center interview",
+          "description": "An applicant attends the social-development center interview Residents of Lebanon file this with Ministry of Social Affairs."
+        },
+        {
+          "name": "Institution licence",
+          "description": "An association asks which licence a care institution needs Residents of Lebanon file this with Ministry of Social Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Lebanon, which counter accepts NPTP registration when the applicant lives outside the main city",
+        "A Social center interview file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Institution licence after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the NPTP registration packet, matching the civil identity record.",
+        "Scan Social center interview supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "NPTP registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household asks how to be considered for the National Poverty Targeting Program Residents of Lebanon file this with Ministry of Social Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the NPTP registration form must match the identity document Lebanon already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge NPTP registration at Ministry of Social Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy-water",
+      "name": "Ministry of Energy and Water",
+      "icon": "Zap",
+      "description": "Energy and Water sets policy for Électricité du Liban and the water establishments.",
+      "services": [
+        {
+          "name": "EDL subscription",
+          "description": "A household asks about an Électricité du Liban subscription Residents of Lebanon file this with Ministry of Energy and Water."
+        },
+        {
+          "name": "Generator bill versus EDL bill",
+          "description": "A subscriber separates the generator charge from the EDL bill Residents of Lebanon file this with Ministry of Energy and Water."
+        },
+        {
+          "name": "Water establishment subscription",
+          "description": "An owner applies to the regional water establishment Residents of Lebanon file this with Ministry of Energy and Water."
+        }
+      ],
+      "commonIssues": [
+        "In Lebanon, which counter accepts EDL subscription when the applicant lives outside the main city",
+        "A Generator bill versus EDL bill file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Water establishment subscription after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the EDL subscription packet, matching the civil identity record.",
+        "Scan Generator bill versus EDL bill supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "EDL subscription",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household asks about an Électricité du Liban subscription Residents of Lebanon file this with Ministry of Energy and Water."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the EDL subscription form must match the identity document Lebanon already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge EDL subscription at Ministry of Energy and Water and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economy-trade",
+      "name": "Ministry of Economy and Trade",
+      "icon": "Briefcase",
+      "description": "Economy and Trade registers commercial companies and consumer-protection complaints.",
+      "services": [
+        {
+          "name": "Commercial register filing",
+          "description": "A company files at the commercial register Residents of Lebanon file this with Ministry of Economy and Trade."
+        },
+        {
+          "name": "Consumer complaint",
+          "description": "A buyer files a consumer-protection complaint Residents of Lebanon file this with Ministry of Economy and Trade."
+        },
+        {
+          "name": "Exclusive agency query",
+          "description": "An importer asks whether an exclusive agency is still recorded Residents of Lebanon file this with Ministry of Economy and Trade."
+        }
+      ],
+      "commonIssues": [
+        "In Lebanon, which counter accepts Commercial register filing when the applicant lives outside the main city",
+        "A Consumer complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Exclusive agency query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Commercial register filing packet, matching the civil identity record.",
+        "Scan Consumer complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Commercial register filing",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A company files at the commercial register Residents of Lebanon file this with Ministry of Economy and Trade."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Commercial register filing form must match the identity document Lebanon already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Commercial register filing at Ministry of Economy and Trade and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "The Ministry of Agriculture registers farmers and phytosanitary exports Residents of Lebanon use Ministry of Agriculture for this work.",
+      "services": [
+        {
+          "name": "Farmer card",
+          "description": "A farmer updates the ministry farmer card Residents of Lebanon file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Phytosanitary certificate",
+          "description": "An exporter requests a phytosanitary certificate Residents of Lebanon file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Veterinary movement paper",
+          "description": "A herder asks which movement paper is required Residents of Lebanon file this with Ministry of Agriculture."
+        }
+      ],
+      "commonIssues": [
+        "In Lebanon, which counter accepts Farmer card when the applicant lives outside the main city",
+        "A Phytosanitary certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Veterinary movement paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer card packet, matching the civil identity record.",
+        "Scan Phytosanitary certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the ministry farmer card Residents of Lebanon file this with Ministry of Agriculture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer card form must match the identity document Lebanon already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer card at Ministry of Agriculture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
